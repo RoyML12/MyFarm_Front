@@ -1,0 +1,111 @@
+const storeProducts = [
+  {
+    id: 1,
+    name: "Zeus 450",
+    typeMaterial: "Semen",
+    breed: "Brahman",
+    origin: "Nacional",
+    location: "Chiapas",
+    price: 2500,
+    availability: "Disponible",
+    seller: "Rancho Los Encinos",
+    certifications: ["Sanitario", "Registro"],
+    image: "https://placehold.co/1200x900/eaf4ec/239b56?text=Zeus+450",
+    description:
+      "Material genético bovino de alta calidad orientado a programas de mejoramiento productivo. Ideal para ganaderías que buscan fortalecer línea racial y rendimiento.",
+    pedigree: "Línea élite con antecedentes de alto desempeño reproductivo.",
+    notes:
+      "Disponible para entrega nacional. Requiere validación logística previa según destino.",
+  },
+  {
+    id: 2,
+    name: "Atlas Prime",
+    typeMaterial: "Embriones",
+    breed: "Angus",
+    origin: "Internacional",
+    location: "Texas",
+    price: 18500,
+    availability: "Bajo pedido",
+    seller: "North Farm Genetics",
+    certifications: ["Pedigrí", "Sanitario"],
+    image: "https://placehold.co/1200x900/f2f7f3/239b56?text=Atlas+Prime",
+    description:
+      "Embriones seleccionados para proyectos de mejora genética enfocados en calidad de carne y rusticidad.",
+    pedigree: "Procedencia internacional con documentación de control genealógico.",
+    notes:
+      "La disponibilidad final depende de agenda de envío y validación documental.",
+  },
+  {
+    id: 3,
+    name: "Nova Milk",
+    typeMaterial: "Ovocitos",
+    breed: "Holstein",
+    origin: "Nacional",
+    location: "Jalisco",
+    price: 9200,
+    availability: "Disponible",
+    seller: "BioGen Lechero",
+    certifications: ["Certificado", "Trazabilidad"],
+    image: "https://placehold.co/1200x900/eaf4ec/239b56?text=Nova+Milk",
+    description:
+      "Ovocitos orientados a líneas lecheras, pensados para hatos con objetivos de producción láctea sostenida.",
+    pedigree: "Perfil genético útil para programas de producción lechera.",
+    notes:
+      "Se recomienda asesoría previa para compatibilidad con el programa reproductivo.",
+  },
+  {
+    id: 4,
+    name: "Titan Red",
+    typeMaterial: "Semen",
+    breed: "Gyr",
+    origin: "Nacional",
+    location: "Veracruz",
+    price: 2100,
+    availability: "Disponible",
+    seller: "Ganadería Santa Elena",
+    certifications: ["Validado", "Sanitario"],
+    image: "https://placehold.co/1200x900/f2f7f3/239b56?text=Titan+Red",
+    description:
+      "Alternativa genética para proyectos que buscan rusticidad, adaptación y mejor desempeño en condiciones tropicales.",
+    pedigree: "Línea adaptada a climas cálidos y sistemas productivos regionales.",
+    notes: "Entrega sujeta a disponibilidad de lote.",
+  },
+  {
+    id: 5,
+    name: "Imperial Black",
+    typeMaterial: "Embriones",
+    breed: "Brangus",
+    origin: "Internacional",
+    location: "Argentina",
+    price: 24000,
+    availability: "Reservado",
+    seller: "Criadero Imperial",
+    certifications: ["Pedigrí", "Exportación"],
+    image: "https://placehold.co/1200x900/eaf4ec/239b56?text=Imperial+Black",
+    description:
+      "Material orientado a programas premium con enfoque en calidad racial y potencial comercial.",
+    pedigree: "Documentación internacional con respaldo de exportación.",
+    notes:
+      "Actualmente reservado. Puede solicitarse información adicional al vendedor.",
+  },
+  {
+    id: 6,
+    name: "Gaia Select",
+    typeMaterial: "Ovocitos",
+    breed: "Simmental",
+    origin: "Nacional",
+    location: "Nuevo León",
+    price: 8700,
+    availability: "Disponible",
+    seller: "Select Genetics MX",
+    certifications: ["Certificado", "Sanitario"],
+    image: "https://placehold.co/1200x900/f2f7f3/239b56?text=Gaia+Select",
+    description:
+      "Ovocitos seleccionados para proyectos ganaderos con interés en equilibrio entre crecimiento y productividad.",
+    pedigree: "Buena base genética para programas de selección estructurados.",
+    notes:
+      "Compatible con estrategias de reproducción asistida bajo asesoría técnica.",
+  },
+];
+
+export default storeProducts;
